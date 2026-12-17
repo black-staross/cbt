@@ -28,6 +28,8 @@ from generators.gen_elec_craftsman import generate_elec_craftsman_sessions
 from generators.gen_ind_safety_ind_eng import generate_ind_safety_ind_eng_sessions
 from generators.gen_hazmat_craftsman import generate_hazmat_craftsman_sessions
 from generators.gen_gas_craftsman import generate_gas_craftsman_sessions
+from generators.gen_history_adv import generate_history_adv_sessions
+from generators.gen_local9_admin import generate_local9_admin_sessions
 
 OUTPUT_DIR = BASE_DIR / "src" / "data" / "questions"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -200,6 +202,8 @@ def main():
         ("12. 산업안전산업기사", "ind_safety_ind_eng.json", generate_ind_safety_ind_eng_sessions),
         ("13. 위험물기능사", "hazmat_craftsman.json", generate_hazmat_craftsman_sessions),
         ("14. 가스기능사", "gas_craftsman.json", generate_gas_craftsman_sessions),
+        ("15. 한국사능력검정시험 (심화)", "history_adv.json", generate_history_adv_sessions),
+        ("16. 9급 지방직 공무원 (일반행정)", "local9_admin.json", generate_local9_admin_sessions),
     ]
     new_total = 0
     for label, filename, gen_fn in new_specs:
@@ -210,7 +214,7 @@ def main():
         print(f"✔ {label}: {len(qs)}문항 완료 ({filename})")
 
     total_all = len(eip_written) + len(com1) + len(safety) + len(sqld) + len(adsp) + len(practical) + new_total
-    print(f"\n🎉 총 14종 자격증 {total_all:,}문항의 다중 회차 정규 문제 은행 구축 성공!")
+    print(f"\n🎉 총 16종 시험 {total_all:,}문항의 다중 회차 정규 문제 은행 구축 성공!")
 
 if __name__ == "__main__":
     main()

@@ -156,6 +156,11 @@ export default function ResultModal({
           <div className="mt-3.5 sm:mt-4 inline-flex items-baseline gap-1.5 px-6 py-1.5 sm:py-2 rounded-2xl bg-black/35 backdrop-blur-md border border-white/20 font-mono shadow-inner">
             <span className="text-3xl sm:text-4xl md:text-5xl font-black">{totalScore}</span>
             <span className="text-base sm:text-xl text-white/70 font-bold">/ 100점</span>
+            {examMeta.id === 'history_adv' && isFinalPassed && (
+              <span className="ml-2 px-2.5 py-0.5 rounded-lg bg-amber-400 text-slate-950 text-xs sm:text-sm font-black">
+                {totalScore >= 80 ? '1급' : totalScore >= 70 ? '2급' : '3급'}
+              </span>
+            )}
           </div>
 
           {/* 과락 안내 문구 */}

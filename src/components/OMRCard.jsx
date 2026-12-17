@@ -106,9 +106,9 @@ export default function OMRCard({
               {hasAnswer ? currentAnswer : '미작성'}
             </span>
           ) : (
-            // 4지선다 OMR 마킹 시각화 (손가락으로 쉽게 인지할 수 있는 크기)
+            // 4지선다/5지선다 OMR 마킹 시각화 (손가락으로 쉽게 인지할 수 있는 크기)
             <div className="flex items-center gap-1.5">
-              {[1, 2, 3, 4].map((num) => {
+              {(q.options?.length === 5 ? [1, 2, 3, 4, 5] : [1, 2, 3, 4]).map((num) => {
                 const isSelected = currentAnswer === num;
                 return (
                   <span

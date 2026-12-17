@@ -624,5 +624,91 @@
         "points_per_question": 5
       }
     ]
+  },
+  {
+    "id": "history_adv",
+    "name": "한국사능력검정시험 (심화)",
+    "english_name": "Korean History Proficiency Test (Advanced)",
+    "issuer": "국사편찬위원회",
+    "category": "public",
+    "category_label": "공무원/한국사",
+    "badge_color": "amber",
+    "question_type": "multiple_choice",
+    "question_count": 50,
+    "time_limit": 80,
+    "total_score": 100,
+    "pass_score": 60,
+    "has_fail_criteria": false,
+    "fail_criteria_description": "1급 80점 / 2급 70점 / 3급 60점 (5지선다 · 과락 없음)",
+    "description": "선사 시대부터 현대사까지 사료·연대기·문화유산·정치·사회·경제를 아우르는 한국사 종합 역량 검정",
+    "subjects": [
+      {
+        "id": 1,
+        "name": "1과목 한국사 심화",
+        "question_count": 50,
+        "max_score": 100,
+        "fail_score": 0,
+        "points_per_question": 2
+      }
+    ]
+  },
+  {
+    "id": "local9_admin",
+    "name": "9급 지방직 공무원 (일반행정)",
+    "english_name": "Grade 9 Local Civil Service (General Administration)",
+    "issuer": "인사혁신처 / 지방자치단체",
+    "category": "public",
+    "category_label": "공무원/한국사",
+    "badge_color": "blue",
+    "question_type": "multiple_choice",
+    "question_count": 100,
+    "time_limit": 110,
+    "total_score": 100,
+    "pass_score": 60,
+    "has_fail_criteria": true,
+    "fail_criteria_description": "과목당 40점 미만 과락 (5과목 × 20문항 · 110분)",
+    "description": "개편 출제기조(독해·추론·실용영어)를 반영한 국어·영어·한국사·행정법총론·행정학개론 9급 지방직 일반행정 필기",
+    "subjects": [
+      {
+        "id": 1,
+        "name": "1과목 국어",
+        "question_count": 20,
+        "max_score": 100,
+        "fail_score": 40,
+        "points_per_question": 5
+      },
+      {
+        "id": 2,
+        "name": "2과목 영어",
+        "question_count": 20,
+        "max_score": 100,
+        "fail_score": 40,
+        "points_per_question": 5
+      },
+      {
+        "id": 3,
+        "name": "3과목 한국사",
+        "question_count": 20,
+        "max_score": 100,
+        "fail_score": 40,
+        "points_per_question": 5
+      },
+      {
+        "id": 4,
+        "name": "4과목 행정법총론",
+        "question_count": 20,
+        "max_score": 100,
+        "fail_score": 40,
+        "points_per_question": 5
+      },
+      {
+        "id": 5,
+        "name": "5과목 행정학개론",
+        "question_count": 20,
+        "max_score": 100,
+        "fail_score": 40,
+        "points_per_question": 5
+      }
+    ]
   }
 ]

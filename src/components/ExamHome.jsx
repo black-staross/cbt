@@ -15,7 +15,8 @@ import {
   Layers,
   ArrowRight,
   Infinity,
-  Wrench
+  Wrench,
+  Landmark
 } from 'lucide-react';
 
 export default function ExamHome({
@@ -39,7 +40,8 @@ export default function ExamHome({
 
   const countByCat = (catId) => exams.filter(e => e.category === catId).length;
   const categories = [
-    { id: 'all', label: `전체 자격증 (${exams.length})`, icon: Sparkles },
+    { id: 'all', label: `전체 (${exams.length})`, icon: Sparkles },
+    { id: 'public', label: `공무원 / 한국사 (${countByCat('public')})`, icon: Landmark },
     { id: 'craftsman', label: `기능사 (${countByCat('craftsman')})`, icon: Wrench },
     { id: 'engineer', label: `기사 / 산업기사 (${countByCat('engineer')})`, icon: ShieldCheck },
     { id: 'it', label: `IT / 개발 (${countByCat('it')})`, icon: Cpu },
@@ -77,6 +79,21 @@ export default function ExamHome({
         { num: 2, label: '제2회 (여름 검정)' },
         { num: 3, label: '제3회 (가을 검정)' },
         { num: 4, label: '제4회 (겨울 검정)' }
+      ];
+    }
+    if (examId === 'history_adv') {
+      return [
+        { num: 1, label: '제1회 정기시험 (상반기)' },
+        { num: 2, label: '제2회 정기시험 (상반기)' },
+        { num: 3, label: '제3회 정기시험 (하반기)' },
+        { num: 4, label: '제4회 정기시험 (하반기)' }
+      ];
+    }
+    if (examId === 'local9_admin') {
+      return [
+        { num: 1, label: '제1회 지방직 기출형' },
+        { num: 2, label: '제2회 국가·지방 연계형' },
+        { num: 3, label: '제3회 개편기조 실전형' }
       ];
     }
     return [

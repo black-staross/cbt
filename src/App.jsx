@@ -8,7 +8,7 @@ import ResultModal from './components/ResultModal';
 import SubjectTabBar from './components/SubjectTabBar';
 import { BookOpen } from 'lucide-react';
 
-// 14종 문제 데이터 정적 import (2020~2026년 다중 회차 대규모 문제 은행)
+// 16종 문제 데이터 정적 import (2020~2026년 다중 회차 대규모 문제 은행)
 import sqldQuestions from './data/questions/sqld.json';
 import adspQuestions from './data/questions/adsp.json';
 import eipWrittenQuestions from './data/questions/eip_written.json';
@@ -23,6 +23,8 @@ import elecCraftsmanQuestions from './data/questions/elec_craftsman.json';
 import indSafetyIndEngQuestions from './data/questions/ind_safety_ind_eng.json';
 import hazmatCraftsmanQuestions from './data/questions/hazmat_craftsman.json';
 import gasCraftsmanQuestions from './data/questions/gas_craftsman.json';
+import historyAdvQuestions from './data/questions/history_adv.json';
+import local9AdminQuestions from './data/questions/local9_admin.json';
 
 const QUESTIONS_MAP = {
   sqld: sqldQuestions,
@@ -39,7 +41,9 @@ const QUESTIONS_MAP = {
   elec_craftsman: elecCraftsmanQuestions,
   ind_safety_ind_eng: indSafetyIndEngQuestions,
   hazmat_craftsman: hazmatCraftsmanQuestions,
-  gas_craftsman: gasCraftsmanQuestions
+  gas_craftsman: gasCraftsmanQuestions,
+  history_adv: historyAdvQuestions,
+  local9_admin: local9AdminQuestions
 };
 
 export default function App() {
